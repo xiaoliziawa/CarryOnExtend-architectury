@@ -43,6 +43,3 @@ side = "BOTH"
 
 [[mixins]]
 config = "carryonextend.mixins.json"
-
-[[mixins]]
-config = "carryonextend.neoforge.mixins.json"
